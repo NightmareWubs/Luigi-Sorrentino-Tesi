@@ -1,0 +1,292 @@
+/* Colore primario del tema */
+:root {
+    --primary-color: #18c0c9; /* Turchese Fiat Elettrico */
+    --secondary-color: #1a2980; /* Blu profondo istituzionale */
+}
+
+/* Font globale moderno */
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Sfondo header */
+.bg-success {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%) !important;
+}
+
+/* Bottone primario */
+.btn-outline-success {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* Effetto hover sul bottone con bordo: sfondo e testo cambiano */
+.btn-outline-success:hover {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+/* Bottone con solo bordo colore primario */
+.custom-outline-btn {
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    background-color: transparent;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Effetto hover sul bottone personalizzato: sfondo leggermente colorato */
+.custom-outline-btn:hover {
+    background-color: rgba(137, 169, 74, 0.1); /* Versione trasparente del colore primario */
+    color: var(--primary-color);
+}
+
+/* Sfondo sezione report */
+.bg-info {
+    background-color: #e6fcfd !important; /* Turchese molto chiaro */
+    color: #333 !important;
+}
+
+/* Logo banner */
+.hero-banner {
+    background-color: #f8f9fa;
+    padding: 0;
+    text-align: center;
+    position: relative;
+}
+
+/* Container logo banner */
+.hero-image-container {
+    width: 100%;
+    margin: 0 auto;
+    position: relative;
+    height: 85vh; /* Altezza moderna fissa relativa alla viewport */
+    overflow: hidden;
+}
+
+/* Immagine principale */
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* L'immagine copre il contenitore senza deformarsi */
+    object-position: center;
+    display: block;
+}
+
+/* Testo sovrapposto all'immagine principale */
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Centra il testo */
+    color: white;
+    /* Effetto Glassmorphism Moderno */
+    background-color: rgba(0, 0, 0, 0.4); /* Sfondo scuro semitrasparente */
+    backdrop-filter: blur(10px); /* Sfocatura dello sfondo */
+    -webkit-backdrop-filter: blur(10px); /* Supporto Safari */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Bordo sottile */
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); /* Ombra morbida */
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    opacity: 1; /* Sempre visibile */
+    z-index: 10; /* Assicura che il testo sia sopra l'immagine */
+    width: 90%;
+    max-width: 800px;
+}
+
+/* Stile per il testo principale (lead) */
+.hero-text .lead {
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* Stile per il testo secondario */
+.hero-text p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* Stile per il bottone "Scopri di Più" */
+.hero-text .btn {
+    color: white !important;
+    border-color: white !important;
+    background-color: transparent !important;
+    font-size: 1.2rem;
+    padding: 12px 30px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+/* Effetto hover sul bottone "Scopri di Più" */
+.hero-text .btn:hover {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    color: var(--primary-color) !important;
+}
+
+/* Margine superiore per il bottone */
+.hero-text .mt-3 {
+    margin-top: 1.5rem !important;
+}
+
+/* Testo hero banner responsivo */
+@media (max-width: 768px) {
+    .hero-text {
+        width: 90%;
+        padding: 15px;
+        font-size: 0.9rem;
+    }
+
+    .hero-text p {
+        margin-bottom: 0;
+    }
+
+    .hero-text .lead {
+        font-size: 1.1rem;
+        margin-bottom: 0;
+    }
+    .hero-text .btn {
+        font-size: 1rem;
+        padding: 10px 20px;
+        margin-bottom: 0;
+    }
+
+    .hero-text .mt-3 {
+        margin-top: 0 !important;
+    }
+}
+
+/* Stile del titolo principale nell'header */
+.header-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 2.8rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Ombra leggera sul testo */
+}
+
+/* Stile per la parte secondaria del titolo (es. "Innovazione e Sostenibilità") */
+.header-title .secondary {
+    color: #ffffff;
+    font-style: italic;
+}
+
+/* Effetto hover sull'immagine */
+.image-hover:hover {
+    transform: scale(1.05); /* Ingrandisce leggermente l'immagine */
+    transition: transform 0.3s ease; /* Transizione fluida per l'ingrandimento */
+}
+
+/* Effetto hover sulle card */
+.card-hover {
+    transition: box-shadow 0.3s ease; /* Transizione fluida per l'ombra */
+    display: flex;
+    flex-direction: column; /* Dispone gli elementi interni in colonna */
+}
+
+/* Mostra un'ombra sulla card al passaggio del mouse */
+.card-hover:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombra leggera */
+}
+
+/* Effetto "onda" al click */
+.custom-outline-btn::after {
+    content: '';
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(24, 192, 201, 0.2); /* Versione trasparente del colore primario */
+    transform: scaleX(0); /* Inizialmente scalato a 0 sull'asse X */
+    transform-origin: center; /* L'origine della trasformazione è al centro */
+    transition: transform 0.5s ease; /* Transizione fluida per l'effetto onda */
+    z-index: -1; /* Posiziona l'effetto sotto il testo del bottone */
+}
+
+/* Classe per attivare l'effetto "onda" */
+.wave-effect::after {
+    transform: scaleX(1); /* Scala l'onda per mostrare l'effetto */
+}
+
+.report-section {
+    background-color: #f0f0f0;
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.stats-section {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding: 2rem;
+}
+
+.stat-box {
+    background-color: white;
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem;
+}
+
+.electrification-section {
+    background-color: #f8f9fa;
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.electrification-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 4rem;
+}
+
+.electrification-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+    position: relative;
+    overflow: hidden;
+}
+
+.electrification-card:hover {
+    transform: scale(1.03);
+}
+
+.timeline-circle {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    position: absolute;
+    top: -10px;
+    right: -10px;
+}
+
+.electrification-card h3 {
+    margin-top: 1rem;
+    color: #333;
+}
+
+.electrification-card p {
+    color: #666;
+}
+
+/* Highlight text style */
+.text-highlight {
+    color: #28a745;
+    font-weight: bold;
+}
